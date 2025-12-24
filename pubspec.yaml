@@ -1,0 +1,47 @@
+name: neobank_app
+description: "Revolutionary Egyptian NeoBank App with Antigravity UI"
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.10.1
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  cupertino_icons: ^1.0.8
+  
+  # Supabase
+  supabase_flutter: ^2.3.0
+  
+  # State Management
+  flutter_riverpod: ^2.6.1
+  riverpod_annotation: ^2.6.1
+  
+  # Charts
+  fl_chart: ^0.69.2
+  
+  # UI Enhancements
+  google_fonts: ^6.2.1
+  flutter_animate: ^4.5.2
+  shimmer: ^3.0.0
+  
+  # Utilities
+  intl: ^0.20.1
+  equatable: ^2.0.7
+  uuid: ^4.5.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+  riverpod_generator: ^2.6.3
+  build_runner: ^2.4.14
+  mockito: ^5.4.5
+
+flutter:
+  uses-material-design: true
+  
+  assets:
+    - assets/images/
